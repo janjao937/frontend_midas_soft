@@ -1,0 +1,40 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 12px;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  margin: 0 0 4px;
+}
+
+.card-category {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.card-rating {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #333;
+}
